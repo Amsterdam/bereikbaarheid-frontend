@@ -23,7 +23,7 @@ interface DataSourcesLinksBlockProps {
 
 const URL_ALL_DATA = `https://data.amsterdam.nl/datasets/YLTyzpWP6Vz2QQ/amsterdams-wegenbestand/`
 
-const QUESTION_RECIPIENT = 'b.bussink@amsterdam.nl'
+const QUESTION_RECIPIENT = 'bereikbaarheidskaart@amsterdam.nl'
 const QUESTION_SUBJECT = `Vraag over data van bereikbaarheid.amsterdam.nl`
 const QUESTION_BODY = `Beschrijf zo volledig mogelijk waar je tegenaan loopt:
   - Welke data probeer je te downloaden?
