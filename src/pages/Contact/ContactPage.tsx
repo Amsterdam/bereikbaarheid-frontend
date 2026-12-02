@@ -8,7 +8,7 @@ import { MainContent, PageWrapper } from '../../shared/components/FullPageSize'
 import Header from '../../shared/components/Header'
 import { getMailtoLink } from '../../shared/utils/email'
 
-const FEEDBACK_RECIPIENT = 'stadsloket.centrum.vergunningen.dvl@amsterdam.nl'
+const FEEDBACK_RECIPIENT = 'bereikbaarheidskaart@amsterdam.nl'
 const FEEDBACK_SUBJECT = 'Terugmelding bereikbaarheid.amsterdam.nl'
 const FEEDBACK_BODY = `Beschrijf zo volledig mogelijk van welk onjuist gegeven\
  je een melding wilt maken:
@@ -18,7 +18,7 @@ const FEEDBACK_BODY = `Beschrijf zo volledig mogelijk van welk onjuist gegeven\
    mogelijk relevante documenten in de bijlage toe (bijvoorbeeld: een foto).
 `
 
-const QUESTION_RECIPIENT = 'stadsloket.centrum.vergunningen.dvl@amsterdam.nl'
+const QUESTION_RECIPIENT = 'bereikbaarheidskaart@amsterdam.nl'
 const QUESTION_SUBJECT = `Probleem melden of suggestie voor bereikbaarheid.amsterdam.nl`
 const QUESTION_BODY = `Beschrijf zo volledig mogelijk waar je tegenaan loopt:
   - Om welk onderdeel van de pagina gaat het?
