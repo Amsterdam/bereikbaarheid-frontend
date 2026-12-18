@@ -1,7 +1,7 @@
 import { Column, Row } from '@amsterdam/asc-ui'
 import { useQuery } from '@tanstack/react-query'
 import { getRoadSection } from '../../api/bereikbaarheid/road-elements'
-import { useParams } from 'react-router-dom'
+import { useParams } from 'react-router'
 import ContentContainer from '../../shared/components/ContentContainer'
 import Header from '../../shared/components/Header'
 import LoadingSpinner from '../../shared/components/LoadingSpinner'

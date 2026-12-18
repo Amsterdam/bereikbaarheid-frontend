@@ -2,7 +2,7 @@ import { ReactNode } from 'react'
 
 import { act, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { MemoryRouter } from 'react-router-dom'
+import { MemoryRouter } from 'react-router'
 
 import { withAppContext } from '../../../../../../test/utils/withAppContext'
 import { withQueryClient } from '../../../../../../test/utils/withQueryClient'
@@ -31,9 +31,9 @@ describe('ProhibitorySignsFormScenarioAddress', () => {
   })
 
   it('renders a list of address options', async () => {
-    await act(async () => {
-      const { user } = setup(<ProhibitorySignsFormScenarioAddress />)
+    const { user } = setup(<ProhibitorySignsFormScenarioAddress />)
 
+    await act(async () => {
       // search for (part of) an address
       await user.type(
         screen.getByRole('textbox', {
@@ -105,9 +105,9 @@ describe('ProhibitorySignsFormScenarioAddress', () => {
   })
 
   it('shows an error message if an address is not found', async () => {
-    await act(async () => {
-      const { user } = setup(<ProhibitorySignsFormScenarioAddress />)
+    const { user } = setup(<ProhibitorySignsFormScenarioAddress />)
 
+    await act(async () => {
       // search for (part of) an address
       await user.type(
         screen.getByRole('textbox', {

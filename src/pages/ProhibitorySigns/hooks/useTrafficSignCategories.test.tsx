@@ -1,7 +1,7 @@
 import { ReactNode } from 'react'
 
-import { renderHook } from '@testing-library/react-hooks'
-import { MemoryRouter } from 'react-router-dom'
+import { renderHook } from '@testing-library/react'
+import { MemoryRouter } from 'react-router'
 
 import ProhibitorySignsPageProvider from '../contexts/PageProvider'
 

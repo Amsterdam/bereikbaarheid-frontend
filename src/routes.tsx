@@ -1,5 +1,5 @@
 import TouringcarPage from 'pages/Touringcar/TouringcarPage'
-import { Navigate, RouteObject } from 'react-router-dom'
+import { Navigate, RouteObject } from 'react-router'
 
 import ContactPage from 'pages/Contact/ContactPage'
 import DataSourcesPage from 'pages/DataSources/DataSourcesPage'

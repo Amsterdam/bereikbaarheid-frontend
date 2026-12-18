@@ -1,6 +1,6 @@
 import React from 'react'
 
-import ReactDOM from 'react-dom'
+import { createRoot } from 'react-dom/client'
 
 import App, { isProd } from './App'
 import './i18n'
@@ -18,7 +18,8 @@ declare global {
   }
 }
 
-ReactDOM.render(
+const root = createRoot(document.getElementById('root') as HTMLElement)
+root.render(
   <React.StrictMode>
     <TelemetryProvider
       connectionString={window?._env_?.REACT_APP_APPLICATIONINSIGHTS_CONNECTION_STRING}
@@ -28,6 +29,5 @@ ReactDOM.render(
     >
       <App />
     </TelemetryProvider>
-  </React.StrictMode>,
-  document.getElementById('root')
+  </React.StrictMode>
 )

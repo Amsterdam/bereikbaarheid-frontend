@@ -4,7 +4,7 @@ import { TouringcarMessage } from '../../../api/touringcar/messages'
 import { TouringcarParkingSpace } from '../../../api/touringcar/parking-spaces'
 import { TouringcarStop } from '../../../api/touringcar/stops'
 import { format } from 'date-fns'
-import { useSearchParams } from 'react-router-dom'
+import { useSearchParams } from 'react-router'
 import { DATE_FORMAT_REVERSED } from '../../../shared/utils/dateTime'
 
 import {
