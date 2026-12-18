@@ -65,8 +65,8 @@ export const FormScenarioStartValidationSchema = z.object({
   vehicleHeight: zToNumber(
     z
       .number({
-        required_error: 'Voer hoogte voertuig in',
-        invalid_type_error: 'Voer een getal in tussen 0 m en 4 m',
+        error: issue =>
+          issue.input === undefined ? 'Voer hoogte voertuig in' : 'Voer een getal in tussen 0 m en 4 m',
       })
       .gt(0, 'Hoogte moet vallen tussen 0 m en 4 m')
       .max(4, 'Hoogte moet vallen tussen 0 m en 4 m. Neem contact op met het RDW.')
