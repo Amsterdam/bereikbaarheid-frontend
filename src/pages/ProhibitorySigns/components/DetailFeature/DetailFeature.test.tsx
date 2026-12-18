@@ -1,5 +1,5 @@
 import { render, screen } from '@testing-library/react'
-import { MemoryRouter } from 'react-router-dom'
+import { MemoryRouter } from 'react-router'
 
 import { withMapContext } from '../../../../../test/utils/prohibitorySigns/withMapContext'
 import { withQueryClient } from '../../../../../test/utils/withQueryClient'

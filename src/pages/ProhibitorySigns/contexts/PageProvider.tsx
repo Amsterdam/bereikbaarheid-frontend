@@ -1,6 +1,6 @@
 import { ReactNode, useState } from 'react'
 
-import { useSearchParams } from 'react-router-dom'
+import { useSearchParams } from 'react-router'
 
 import { Address } from '../../../types/address'
 import { Vehicle } from '../types/vehicle'

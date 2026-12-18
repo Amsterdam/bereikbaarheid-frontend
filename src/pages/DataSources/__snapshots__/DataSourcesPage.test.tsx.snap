@@ -86,6 +86,7 @@ exports[`DataSourcesPage > renders correctly 1`] = `
                   >
                     <a
                       class="sc-dcJsrY gcSowv sc-hHOBiw sc-kWtpeL fSwEJJ jaGJBC"
+                      data-discover="true"
                       href="/op-kenteken"
                       title="Op kenteken:
 
@@ -151,6 +152,7 @@ Stremmingen die aanzienlijke invloed hebben op het verkeer en langere tijd duren
                   >
                     <a
                       class="sc-dcJsrY gcSowv sc-hHOBiw sc-kWtpeL fSwEJJ jaGJBC"
+                      data-discover="true"
                       href="/laden-lossen"
                       title="Laden en lossen:
 
@@ -173,6 +175,7 @@ Deze kaart biedt informatie voor logistiek planners en chauffeurs die in de stad
                   >
                     <a
                       class="sc-dcJsrY gcSowv sc-hHOBiw sc-kWtpeL fSwEJJ jaGJBC"
+                      data-discover="true"
                       href="/touringcar"
                       title="Touringcar:
 
@@ -196,6 +199,7 @@ Overzicht met informatie specifiek voor touringcars, zoals halteerplekken en par
                     <a
                       active="true"
                       class="sc-dcJsrY gcSowv sc-hHOBiw sc-kWtpeL fSwEJJ gPUWWI"
+                      data-discover="true"
                       href="/data"
                       style="font-weight: normal;"
                       title="Databronnen:
@@ -219,6 +223,7 @@ De databronnen uit de verschillende kaartlagen kunt u hier downloaden en zo gebr
                   >
                     <a
                       class="sc-dcJsrY gcSowv sc-hHOBiw sc-kWtpeL fSwEJJ jaGJBC"
+                      data-discover="true"
                       href="/contact"
                       style="font-weight: normal;"
                       title="Contact & help:
@@ -958,6 +963,7 @@ FAQ en contactgegevens"
                 >
                   <a
                     class="sc-dcJsrY gcSowv sc-hHOBiw sc-kWtpeL fSwEJJ jaGJBC"
+                    data-discover="true"
                     href="/op-kenteken"
                     title="Op kenteken:
 
@@ -1023,6 +1029,7 @@ Stremmingen die aanzienlijke invloed hebben op het verkeer en langere tijd duren
                 >
                   <a
                     class="sc-dcJsrY gcSowv sc-hHOBiw sc-kWtpeL fSwEJJ jaGJBC"
+                    data-discover="true"
                     href="/laden-lossen"
                     title="Laden en lossen:
 
@@ -1045,6 +1052,7 @@ Deze kaart biedt informatie voor logistiek planners en chauffeurs die in de stad
                 >
                   <a
                     class="sc-dcJsrY gcSowv sc-hHOBiw sc-kWtpeL fSwEJJ jaGJBC"
+                    data-discover="true"
                     href="/touringcar"
                     title="Touringcar:
 
@@ -1068,6 +1076,7 @@ Overzicht met informatie specifiek voor touringcars, zoals halteerplekken en par
                   <a
                     active="true"
                     class="sc-dcJsrY gcSowv sc-hHOBiw sc-kWtpeL fSwEJJ gPUWWI"
+                    data-discover="true"
                     href="/data"
                     style="font-weight: normal;"
                     title="Databronnen:
@@ -1091,6 +1100,7 @@ De databronnen uit de verschillende kaartlagen kunt u hier downloaden en zo gebr
                 >
                   <a
                     class="sc-dcJsrY gcSowv sc-hHOBiw sc-kWtpeL fSwEJJ jaGJBC"
+                    data-discover="true"
                     href="/contact"
                     style="font-weight: normal;"
                     title="Contact & help:

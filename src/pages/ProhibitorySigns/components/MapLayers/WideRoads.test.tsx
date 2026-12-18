@@ -1,6 +1,6 @@
 import { screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { generatePath } from 'react-router-dom'
+import { generatePath } from 'react-router'
 import { describe, it, expect } from 'vitest'
 
 import { withApp } from '../../../../../test/utils/withApp'

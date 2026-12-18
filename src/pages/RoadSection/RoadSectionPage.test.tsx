@@ -1,5 +1,5 @@
 import { screen } from '@testing-library/react'
-import { generatePath } from 'react-router-dom'
+import { generatePath } from 'react-router'
 import { describe, it, expect, vi } from 'vitest'
 
 import { withApp } from '../../../test/utils/withApp'
@@ -20,7 +20,7 @@ describe('RoadSectionPage', () => {
     expect(screen.getAllByRole('heading', { level: 1 })[1]).toHaveTextContent('Wegvak 24115')
 
     // smoke test map - see if attribution is visible
-    expect(screen.getByText(/VMA/)).toBeInTheDocument()
+    expect(await screen.findByText(/VMA/)).toBeInTheDocument()
   })
 
   it('shows the error page when a road section is not found', async () => {
