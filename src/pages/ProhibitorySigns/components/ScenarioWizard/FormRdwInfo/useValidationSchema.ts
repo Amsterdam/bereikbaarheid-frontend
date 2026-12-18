@@ -43,8 +43,12 @@ export const useRdwInfoValidationSchema = () => {
     vehiclePayload: zToNumber(
       z
         .number({
-          required_error: !vehicle.hasTrailer ? 'Voer lading voertuig in' : 'Voer lading van combinatie in',
-          invalid_type_error: 'Voer een nummer in',
+          error: issue =>
+            issue.input === undefined
+              ? !vehicle.hasTrailer
+                ? 'Voer lading voertuig in'
+                : 'Voer lading van combinatie in'
+              : 'Voer een nummer in',
         })
         .min(0, 'Lading moet minimaal 0 kg zijn')
         .refine(
@@ -63,7 +67,7 @@ export const useRdwInfoValidationSchema = () => {
       val => Number(String(val).replace(',', '.')),
       z
         .number({
-          invalid_type_error: 'Voer een nummer in voor lading',
+          error: 'Voer een nummer in voor lading',
         })
         .min(
           generalInfo.data?.[0].derived.curbWeight!,
@@ -77,8 +81,12 @@ export const useRdwInfoValidationSchema = () => {
     vehicleAxleWeight: zToNumber(
       z
         .number({
-          required_error: !vehicle.hasTrailer ? 'Voer aslast voertuig in' : 'Voer maximale aslast van combinatie in',
-          invalid_type_error: 'Voer een nummer in',
+          error: issue =>
+            issue.input === undefined
+              ? !vehicle.hasTrailer
+                ? 'Voer aslast voertuig in'
+                : 'Voer maximale aslast van combinatie in'
+              : 'Voer een nummer in',
         })
         .min(0, 'Aslast moet minimaal 0 kg zijn')
         .max(maxAxleWeight(), `Aslast mag niet meer zijn dan ${maxAxleWeight()} kg. Neem contact op met het RDW.`)
@@ -86,8 +94,12 @@ export const useRdwInfoValidationSchema = () => {
     vehicleLength: zToNumber(
       z
         .number({
-          required_error: !vehicle.hasTrailer ? 'Voer lengte voertuig in' : 'Voer lengte van combinatie in',
-          invalid_type_error: 'Voer een nummer in',
+          error: issue =>
+            issue.input === undefined
+              ? !vehicle.hasTrailer
+                ? 'Voer lengte voertuig in'
+                : 'Voer lengte van combinatie in'
+              : 'Voer een nummer in',
         })
         .min(0, 'Lengte moet minimaal 0 m zijn')
         .max(22, 'Lengte mag maximaal 22 m zijn. Neem contact op met het RDW.')
@@ -95,8 +107,12 @@ export const useRdwInfoValidationSchema = () => {
     vehicleWidth: zToNumber(
       z
         .number({
-          required_error: !vehicle.hasTrailer ? 'Voer breedte voertuig in' : 'Voer maximale breedte van combinatie in',
-          invalid_type_error: 'Voer een nummer in',
+          error: issue =>
+            issue.input === undefined
+              ? !vehicle.hasTrailer
+                ? 'Voer breedte voertuig in'
+                : 'Voer maximale breedte van combinatie in'
+              : 'Voer een nummer in',
         })
         .min(minWidth(), `Breedte moet minimaal ${minWidth()} m zijn`)
         .max(3, 'Breedte mag maximaal 3 m zijn. Neem contact op met het RDW.')
